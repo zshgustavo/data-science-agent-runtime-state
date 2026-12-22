@@ -1,0 +1,22 @@
+# Ambiente virtual e caches Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Variáveis de ambiente e segredos locais
+.env
+.env.*
+!.env.example
+
+# Artefatos locais do ADK
+.adk/
+
+# Arquivos de sistema e editor
+.DS_Store
+.vscode/
+.idea/
